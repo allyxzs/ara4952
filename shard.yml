@@ -1,0 +1,10 @@
+name: ara4952
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Metalwork & Hardware Chronicler — metalwork & hardware chronicler with timeline, milestones, notes and retrospective (ARA 4952, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4952:
+    main: src/main.cr
