@@ -1,0 +1,33 @@
+{
+ "n": 4952,
+ "name": "Metalwork & Hardware Chronicler",
+ "function": "metalwork & hardware chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#5390d9",
+ "layout": "grid",
+ "port": 49520,
+ "defaults": [
+  24.0,
+  6.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (hardware pieces)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"42\" r=\"18\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\"/><circle cx=\"42\" cy=\"42\" r=\"6\" fill=\"#5390d9\"/><path d=\"M55 55 L94 94 M82 82 l12-12 M70 94 l12-12\" stroke=\"#5390d9\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
